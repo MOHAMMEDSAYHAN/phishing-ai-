@@ -1,0 +1,80 @@
+Build a full-stack web application called “PhishGuard AI” for detecting phishing messages, emails, and fake social media accounts.
+
+Project Goal:
+Create a working web prototype that demonstrates “AI vs AI in Cybersecurity” by detecting AI-generated phishing attacks across emails, WhatsApp messages, Instagram messages, and fake accounts.
+
+Tech Stack:
+- Frontend: HTML, CSS (modern dark theme), JavaScript
+- Backend: Python with FastAPI
+- AI/ML: HuggingFace Transformers (Multilingual BERT / DistilBERT)
+- Chatbot: Rule-based + AI-powered Q&A
+- Language Support: Multilingual (English + others via auto-detection)
+- Deployment: Replit-ready
+
+Core Features:
+
+1. Email & Message Phishing Detection
+- Input fields for email/message text, sender, and embedded URLs
+- NLP-based detection of urgency, fear, impersonation, and manipulation
+- URL analysis for lookalike domains and malicious links
+- Sender and domain anomaly detection
+
+2. WhatsApp & Instagram Scam Detection
+- Analyze short messages commonly used in social media scams
+- Detect shortened links and suspicious requests
+- Flag unknown or abnormal sender behavior
+
+3. Fake Account Detection (Instagram & WhatsApp)
+- Input fields for account username, bio, account age, and profile image
+- Detect fake accounts using:
+  - Username and bio pattern analysis
+  - Behavioral indicators (mass messaging, repeated links)
+  - Image reuse or fake profile detection (mock logic allowed)
+- Generate a fake account risk score
+
+4. Multilingual Support
+- Automatically detect message language
+- Use multilingual NLP models to analyze phishing content
+- Display results and warnings in selected language
+
+5. AI Security Chatbot
+- Chat interface where users can ask:
+  - “Is this message safe?”
+  - “Why is this account flagged?”
+- Chatbot explains results in simple, user-friendly language
+- Provides phishing awareness tips
+
+6. Risk Scoring & Explainable AI
+- Combine NLP, URL, sender, and account analysis
+- Generate a final risk score (0–100)
+- Display clear explanations for each decision
+- Color-coded output:
+  - Green: Safe
+  - Yellow: Suspicious
+  - Red: Phishing / Fake Account
+
+UI Requirements:
+- Dashboard-style web interface
+- Tabs for:
+  - Email Detection
+  - Message Detection
+  - Fake Account Detection
+  - Chatbot
+- Risk meter or progress bar
+- Clean, hackathon-ready design
+
+API Requirements:
+- POST /analyze-message
+- POST /analyze-email
+- POST /analyze-account
+- POST /chatbot
+- Health check endpoint
+
+Constraints:
+- Code must be modular and well-commented
+- Mock advanced AI modules if needed
+- Focus on working functionality
+- One-click run on Replit
+
+Deliverable:
+A working web prototype that clearly demonstrates multi-platform phishing detection, fake account identification, multilingual support, and an AI chatbot for user guidance.
